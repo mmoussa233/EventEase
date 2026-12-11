@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EventEase — Event Discovery</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <a href="index.html" class="brand">EventEase</a>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="discover.html" class="active">Discover</a>
+      <a href="create-event.html">Create</a>
+      <a href="dashboard.html">Dashboard</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="page-header">
+      <h1>Event Discovery</h1>
+      <span id="weather-badge" class="api-badge">Loading weather...</span>
+    </div>
+
+    <section class="controls">
+      <input type="text" id="search-input" placeholder="Search events by name..." />
+      <button type="button" id="search-btn">Search</button>
+      <select id="category-select">
+        <option value="all">All categories</option>
+        <option value="Music">Music</option>
+        <option value="Tech">Tech</option>
+        <option value="Sports">Sports</option>
+        <option value="Art">Art</option>
+      </select>
+    </section>
+
+    <section id="events-grid" class="grid-2">
+      <article class="event-card" data-category="Music" data-title="Music Festival">
+  <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?auto=format&fit=crop&w=400&q=80" alt="Music Festival" class="event-thumb-img" />
+  <div class="event-info">
+    <h2>Music Festival</h2>
+    <p class="event-meta">2026-12-20 | Cairo | Music</p>
+    <a href="event-details.html?event=Music%20Festival" class="btn btn-secondary">View Details</a>
+  </div>
+</article>
+
+      <article class="event-card" data-category="Tech" data-title="Tech Workshop">
+  <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=400&q=80" alt="Tech Workshop" class="event-thumb-img" />
+  <div class="event-info">
+    <h2>Tech Workshop</h2>
+    <p class="event-meta">2026-12-28 | GIU Campus | Tech</p>
+    <a href="event-details.html?event=Tech%20Workshop" class="btn btn-secondary">View Details</a>
+  </div>
+</article>
+
+      <article class="event-card" data-category="Sports" data-title="Sports Day">
+  <img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=400&q=80" alt="Sports Day" class="event-thumb-img" />
+  <div class="event-info">
+    <h2>Sports Day</h2>
+    <p class="event-meta">2027-01-10 | Main Field | Sports</p>
+    <a href="event-details.html?event=Sports%20Day" class="btn btn-secondary">View Details</a>
+  </div>
+</article>
+
+      <article class="event-card" data-category="Art" data-title="Art Exhibition">
+  <img src="https://images.unsplash.com/photo-1531058020387-3be344559be6?auto=format&fit=crop&w=400&q=80" alt="Art Exhibition" class="event-thumb-img" />
+  <div class="event-info">
+    <h2>Art Exhibition</h2>
+    <p class="event-meta">2027-01-18 | Downtown Gallery | Art</p>
+    <a href="event-details.html?event=Art%20Exhibition" class="btn btn-secondary">View Details</a>
+  </div>
+</article>
+    </section>
+
+    <p id="empty-state" class="empty-state hidden">No events found</p>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

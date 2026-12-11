@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EventEase — Create Event</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <a href="index.html" class="brand">EventEase</a>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="discover.html">Discover</a>
+      <a href="create-event.html" class="active">Create</a>
+      <a href="dashboard.html">Dashboard</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="page-header">
+      <h1>Create Event</h1>
+      <span id="create-api-badge" class="api-badge">Loading venue weather...</span>
+    </div>
+
+    <form id="create-event-form" class="panel create-layout">
+      <div class="cover-upload-box">
+        <strong>Add Event Cover (image)</strong>
+        <input type="file" id="event-cover" accept="image/*" style="max-width: 190px;" />
+        <span id="cover-filename" class="muted">No image selected</span>
+      </div>
+
+      <div>
+        <div class="field-group">
+          <label for="event-name">Event Name *</label>
+          <input type="text" id="event-name" placeholder="Enter event name" />
+        </div>
+
+        <div class="field-group">
+          <label for="event-category">Category *</label>
+          <select id="event-category">
+            <option value="">Select Category</option>
+            <option value="Music">Music</option>
+            <option value="Tech">Tech</option>
+            <option value="Sports">Sports</option>
+            <option value="Art">Art</option>
+          </select>
+        </div>
+
+        <div class="form-row">
+          <div class="field-group">
+            <label for="event-date">Date *</label>
+            <input type="date" id="event-date" />
+          </div>
+          <div class="field-group">
+            <label for="event-time">Time *</label>
+            <input type="time" id="event-time" />
+          </div>
+        </div>
+
+        <div class="field-group">
+          <label for="event-location">Location *</label>
+          <input type="text" id="event-location" placeholder="Enter event location" />
+        </div>
+
+        <div class="field-group">
+          <label for="event-description">Description *</label>
+          <textarea id="event-description" rows="4" placeholder="Describe your event..."></textarea>
+        </div>
+
+        <p id="create-error" class="error-text hidden"></p>
+        <p id="create-success" class="success-text hidden"></p>
+
+        <div class="form-row" style="margin-top: 14px;">
+          <a href="discover.html" class="btn btn-secondary">Cancel</a>
+          <button type="submit" id="submit-event-btn">Create Event</button>
+        </div>
+      </div>
+    </form>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

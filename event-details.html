@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EventEase — Event Details</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <a href="index.html" class="brand">EventEase</a>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="discover.html">Discover</a>
+      <a href="create-event.html">Create</a>
+      <a href="dashboard.html">Dashboard</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="page-header">
+      <h1>Event Details</h1>
+      <span id="details-api-badge" class="api-badge">Loading venue weather...</span>
+    </div>
+
+    <section class="panel grid-2">
+      <img id="detail-image" src="https://images.unsplash.com/photo-1501281668745-f7f57925c3b4?auto=format&fit=crop&w=800&q=80" alt="Event Banner" class="detail-banner-img" />
+      <div>
+        <h2 id="detail-title" style="margin-top: 0;">Event title</h2>
+        <p class="muted"><strong>Category:</strong> <span id="detail-category">General</span></p>
+        <p class="muted"><strong>Date &amp; time:</strong> <span id="detail-datetime">TBD</span></p>
+        <p class="muted"><strong>Location:</strong> <span id="detail-location">Cairo</span></p>
+        <p id="detail-description">Event description goes here.</p>
+
+        <div class="form-row" style="margin-top: 16px;">
+          <a href="guests.html" class="btn btn-secondary">Guests</a>
+          <a href="budget.html" class="btn btn-secondary">Budget</a>
+          <a href="schedule.html" class="btn btn-secondary">Schedule</a>
+          <a href="weather.html" class="btn btn-secondary">Weather</a>
+          <a href="discover.html" class="btn">Back to Events</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

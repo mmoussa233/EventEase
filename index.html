@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EventEase — Home Page</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <a href="index.html" class="brand">EventEase</a>
+    <nav class="nav-links">
+      <a href="index.html" class="active">Home</a>
+      <a href="discover.html">Discover</a>
+      <a href="create-event.html">Create</a>
+      <a href="dashboard.html">Dashboard</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="page-header">
+      <h1>Home Page</h1>
+      <span id="home-api-badge" class="api-badge">Loading FX rate...</span>
+    </div>
+
+    <section class="hero-banner">
+      <h2>Discover and plan your next event</h2>
+      <a href="discover.html" class="btn">Explore Events</a>
+    </section>
+
+    <section>
+      <h2>Featured events</h2>
+      <div class="grid-3">
+        <article class="card">
+  <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?auto=format&fit=crop&w=400&q=80" alt="Music Festival" class="thumb-box-img" />
+  <h3>Music Festival</h3>
+  <p class="muted">2026-12-20 | Music</p>
+  <a href="event-details.html?event=Music%20Festival" class="btn btn-secondary">View Details</a>
+</article>
+
+        <article class="card">
+  <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=400&q=80" alt="Tech Workshop" class="thumb-box-img" />
+  <h3>Tech Workshop</h3>
+  <p class="muted">2026-12-28 | Tech</p>
+  <a href="event-details.html?event=Tech%20Workshop" class="btn btn-secondary">View Details</a>
+</article>
+
+        <article class="card">
+  <img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=400&q=80" alt="Sports Day" class="thumb-box-img" />
+  <h3>Sports Day</h3>
+  <p class="muted">2027-01-10 | Sports</p>
+  <a href="event-details.html?event=Sports%20Day" class="btn btn-secondary">View Details</a>
+</article>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

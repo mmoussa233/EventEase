@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EventEase — Event Schedule</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <a href="index.html" class="brand">EventEase</a>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="discover.html">Discover</a>
+      <a href="create-event.html">Create</a>
+      <a href="dashboard.html">Dashboard</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="page-header">
+      <h1>Event Schedule</h1>
+      <span id="schedule-api-badge" class="api-badge">Loading time...</span>
+    </div>
+
+    <form id="agenda-form" class="panel">
+      <div class="form-row">
+        <input type="text" id="activity-name" placeholder="Activity name" />
+        <input type="time" id="start-time" aria-label="Start time" />
+        <input type="time" id="end-time" aria-label="End time" />
+        <button type="submit" id="add-activity-btn">Add Activity</button>
+      </div>
+      <input type="text" id="activity-desc" placeholder="Activity description" style="width: 100%;" />
+      <p id="schedule-error" class="error-text hidden"></p>
+    </form>
+
+    <section class="panel" style="margin-top: 18px;">
+      <h2>Event agenda</h2>
+      <div id="agenda-list" class="list-stack"></div>
+      <p id="selected-activity-detail" class="muted" style="margin-top: 14px;"></p>
+      <div style="margin-top: 16px;">
+        <a href="dashboard.html" class="btn btn-secondary">Back to Dashboard</a>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EventEase — Guest Management</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <a href="index.html" class="brand">EventEase</a>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="discover.html">Discover</a>
+      <a href="create-event.html">Create</a>
+      <a href="dashboard.html">Dashboard</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="page-header">
+      <h1>Guest Management</h1>
+      <span id="guest-api-badge" class="api-badge">Loading sample guest...</span>
+    </div>
+
+    <form id="guest-form" class="panel">
+      <div class="form-row">
+        <input type="text" id="guest-name" placeholder="Guest name" />
+        <input type="email" id="guest-email" placeholder="Email address" />
+        <button type="submit" id="add-guest-btn">Add Guest</button>
+        <button type="button" id="sample-guest-btn" class="btn-secondary">Fill Sample Guest</button>
+      </div>
+      <p id="guest-error" class="error-text hidden"></p>
+    </form>
+
+    <section class="panel" style="margin-top: 18px;">
+      <h2>Guest list (<span id="attending-count">0</span> Attending)</h2>
+      <div id="guest-list" class="list-stack"></div>
+      <div style="margin-top: 16px;">
+        <a href="dashboard.html" class="btn btn-secondary">Back to Dashboard</a>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

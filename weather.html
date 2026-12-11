@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EventEase — Weather &amp; Venue Information</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <a href="index.html" class="brand">EventEase</a>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="discover.html">Discover</a>
+      <a href="create-event.html">Create</a>
+      <a href="dashboard.html">Dashboard</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="page-header">
+      <h1>Weather &amp; Venue Information</h1>
+      <span id="weather-title-badge" class="api-badge">Loading...</span>
+    </div>
+
+    <section class="panel">
+      <h2>Select event / venue</h2>
+      <div class="form-row">
+        <select id="venue-select">
+          <option value="">Choose event location</option>
+          <option value="cairo">Cairo</option>
+          <option value="alexandria">Alexandria</option>
+          <option value="giza">Giza</option>
+        </select>
+        <input type="date" id="event-date-input" />
+        <button type="button" id="check-weather-btn">Check Weather</button>
+      </div>
+      <p id="weather-status-msg" class="muted">Choose a location and click Check Weather.</p>
+    </section>
+
+    <section class="panel" style="margin-top: 18px;">
+      <h2>Weather at event location</h2>
+      <p><strong>Temperature:</strong> <span id="venue-temp">--</span></p>
+      <p><strong>Conditions:</strong> <span id="venue-conditions">--</span></p>
+      <a href="discover.html" class="btn btn-secondary">Back to Events</a>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

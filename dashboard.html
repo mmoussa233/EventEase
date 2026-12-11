@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EventEase — Event Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <a href="index.html" class="brand">EventEase</a>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="discover.html">Discover</a>
+      <a href="create-event.html">Create</a>
+      <a href="dashboard.html" class="active">Dashboard</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="page-header">
+      <h1>Event Dashboard</h1>
+      <span id="dashboard-api-badge" class="api-badge">Loading weather...</span>
+    </div>
+
+    <section class="grid-3">
+      <div class="card">
+        <div class="muted">Upcoming events</div>
+        <div id="dash-upcoming-count" class="stat-value">00</div>
+      </div>
+      <div class="card">
+        <div class="muted">Total guests</div>
+        <div id="dash-total-guests" class="stat-value">0</div>
+      </div>
+      <div class="card">
+        <div class="muted">Attending</div>
+        <div id="dash-attending-guests" class="stat-value">0</div>
+      </div>
+    </section>
+
+    <section class="panel" style="margin-top: 20px;">
+      <h2>Organizer tools</h2>
+      <div class="form-row">
+        <a href="guests.html" class="btn btn-secondary">Guest Management</a>
+        <a href="budget.html" class="btn btn-secondary">Budget Planner</a>
+        <a href="schedule.html" class="btn btn-secondary">Event Schedule</a>
+        <a href="weather.html" class="btn btn-secondary">Weather &amp; Venue</a>
+      </div>
+    </section>
+
+    <section class="panel" style="margin-top: 20px;">
+      <h2>My upcoming events</h2>
+      <div id="dashboard-events" class="list-stack"></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

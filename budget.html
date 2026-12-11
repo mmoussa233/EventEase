@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EventEase — Budget Planner</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <a href="index.html" class="brand">EventEase</a>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="discover.html">Discover</a>
+      <a href="create-event.html">Create</a>
+      <a href="dashboard.html">Dashboard</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="page-header">
+      <h1>Budget Planner</h1>
+      <span id="budget-api-badge" class="api-badge">Loading FX rate...</span>
+    </div>
+
+    <section class="grid-3">
+      <div class="card">
+        <div class="muted">Total budget</div>
+        <div id="total-budget-display" class="stat-value">$ 0.00</div>
+      </div>
+      <div class="card">
+        <div class="muted">Spent</div>
+        <div id="spent-display" class="stat-value">$ 0.00</div>
+      </div>
+      <div class="card">
+        <div class="muted">Remaining</div>
+        <div id="remaining-display" class="stat-value">$ 0.00</div>
+      </div>
+    </section>
+
+    <p id="over-budget-warning" class="warning-text hidden">
+      Warning: Expenses have exceeded your total budget!
+    </p>
+
+    <section class="panel" style="margin-top: 18px;">
+      <h2>Set budget &amp; Add expense</h2>
+      <div class="form-row">
+        <input type="number" id="budget-input" step="0.01" placeholder="Total budget ($)" />
+        <button type="button" id="save-budget-btn">Save Budget</button>
+      </div>
+
+      <form id="expense-form" class="form-row">
+        <input type="text" id="expense-desc" placeholder="Expense description" />
+        <input type="number" id="expense-amount" step="0.01" placeholder="Amount ($)" />
+        <button type="submit" id="add-expense-btn">Add Expense</button>
+      </form>
+      <p id="budget-error" class="error-text hidden"></p>
+    </section>
+
+    <section class="panel" style="margin-top: 18px;">
+      <h2>Expenses</h2>
+      <div id="expenses-list" class="list-stack"></div>
+      <div style="margin-top: 16px;">
+        <a href="dashboard.html" class="btn btn-secondary">Back to Dashboard</a>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
